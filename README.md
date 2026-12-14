@@ -53,7 +53,7 @@ CSE Student | Aspiring AI/ML Engineer | Data Science & Machine Learning Enthusia
 
 <td align="center" width="120">
 <b>NumPy</b><br><br>
-<img src="https://skillicons.dev/icons?i=numpy" width="60"/>
+<img src="""https://numpy.org/images/logo.svg" width="60"/>
 </td>
 
 <td align="center" width="120">
